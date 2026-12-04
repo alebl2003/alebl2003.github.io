@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Digital de Consulta de Auditoría</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <a class="brand" href="#inicio"><span class="mark">SD</span><span><strong>Sistema Digital de Consulta de Auditoría</strong><small>Auditoría externa PLA/FT/FPADM</small></span></a>
+  <form class="search" id="searchForm" role="search">
+    <input id="q" type="search" placeholder="Buscar en el manual…" aria-label="Buscar en el manual" autocomplete="off">
+  </form>
+  <button class="primary" id="chatBtn">Asistente</button>
+</header>
+<div class="layout">
+  <nav class="side" id="side" aria-label="Navegación del manual"></nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <main id="main" tabindex="-1"><p class="loading">Cargando el manual…</p></main>
+  <aside class="chat" id="chat" aria-label="Asistente de auditoría" hidden>
+    <div class="chat-head">
+      <div><strong>Asistente de auditoría</strong><small id="chatMode"></small></div>
+      <div><button class="icon" id="chatNew" title="Nueva conversación" aria-label="Nueva conversación">↺</button><button class="icon" id="chatWide" title="Ampliar" aria-label="Ampliar">⤢</button><button class="icon" id="chatClose" aria-label="Cerrar asistente">✕</button></div>
+    </div>
+    <div class="chat-log" id="log" aria-live="polite"></div>
+    <form class="chat-form" id="chatForm">
+      <textarea id="msg" rows="2" maxlength="2000" placeholder="Pregunte sobre el contenido del manual…" aria-label="Su pregunta"></textarea>
+      <button class="primary" id="sendBtn">Enviar</button>
+    </form>
+    <p class="chat-note">Verifique las respuestas en el apartado citado antes de usarlas en un encargo.</p>
+  </aside>
+</div>
+<script src="/rag.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "sistema-digital-consulta-auditoria",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test scripts/test.js",
+    "inspect": "node scripts/inspect.js",
+    "demo": "node scripts/build-demo.js"
+  },
+  "engines": { "node": ">=18.17" }
+}

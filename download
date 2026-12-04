@@ -1,0 +1,4 @@
+.env
+data/versions/
+data/active.json
+dist/
